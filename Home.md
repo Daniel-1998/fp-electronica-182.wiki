@@ -9,3 +9,6 @@
 
 
 ### Lista de tareas 3
+
+
+![Koala](https://github.com/Daniel-1998/fp-electronica-182/raw/master/Koala.jpg)
