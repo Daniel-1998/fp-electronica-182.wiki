@@ -1,4 +1,4 @@
-# **Evolcion de los lenguajes de programacion**
+# **Evolucion de los lenguajes de programacion**
 * **Primer lenguaje de programación (1843)**
 Ada Lovelace desarrolla el primer lenguaje de programación cuando escribió un algoritmo para la máquina analítica de Charles Babbage.
 * **Primera generacion (1940)** 
